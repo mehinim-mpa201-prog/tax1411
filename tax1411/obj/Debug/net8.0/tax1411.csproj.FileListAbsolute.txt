@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\tax1411\tax1411\bin\Debug\net8.0\tax1411.exe
+C:\Users\Student\source\repos\tax1411\tax1411\bin\Debug\net8.0\tax1411.deps.json
+C:\Users\Student\source\repos\tax1411\tax1411\bin\Debug\net8.0\tax1411.runtimeconfig.json
+C:\Users\Student\source\repos\tax1411\tax1411\bin\Debug\net8.0\tax1411.dll
+C:\Users\Student\source\repos\tax1411\tax1411\bin\Debug\net8.0\tax1411.pdb
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\tax1411.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\tax1411.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\tax1411.AssemblyInfo.cs
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\tax1411.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\tax1411.dll
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\refint\tax1411.dll
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\tax1411.pdb
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\tax1411.genruntimeconfig.cache
+C:\Users\Student\source\repos\tax1411\tax1411\obj\Debug\net8.0\ref\tax1411.dll
